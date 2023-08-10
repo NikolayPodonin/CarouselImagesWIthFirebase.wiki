@@ -1,1 +1,1 @@
-Welcome to the CarouselImagesWIthFirebase wiki!
+[Mistakes I made working on this project](https://github.com/NikolayPodonin/CarouselImagesWIthFirebase/wiki/Summary-of-mistakes-I-encountered-during-the-integration-of-Firebase-features-and-how-to-avoid-them:)
